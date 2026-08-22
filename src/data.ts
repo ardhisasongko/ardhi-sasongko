@@ -17,7 +17,7 @@ export type Project = {
 export const projects: Project[] = [
   {
     name: "Uang Kematianku",
-    desc: "Aplikasi pencatatan dana sosial (kas kematian) RT 05/01 KP Ciletuh — aliran keuangan transparan dan rapi.",
+    desc: "Pencatatan dana sosial (kas kematian) RT 05/01 KP Ciletuh agar aliran keuangannya transparan dan rapi.",
     stack: "React · Vite",
     href: "https://uang-kematianku.netlify.app/",
     live: true,
