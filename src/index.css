@@ -5,30 +5,26 @@
   --color-ink: #1b1813;
   --color-accent: #b23a26;
   --color-muted: #6e675c;
+  --color-band: #1b1813;
+  --color-bandfg: #f5f2ea;
 
   --font-display: "Fraunces", Georgia, serif;
   --font-sans: "Instrument Sans", system-ui, sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root:not(.light) {
-    --color-paper: #141210;
-    --color-ink: #f5f2ea;
-    --color-muted: #9a9385;
-  }
-}
-
-html.light {
-  --color-paper: #f5f2ea;
-  --color-ink: #1b1813;
-  --color-muted: #6e675c;
+html {
+  color-scheme: light;
 }
 
 html.dark {
-  --color-paper: #141210;
-  --color-ink: #f5f2ea;
-  --color-muted: #9a9385;
+  color-scheme: dark;
+  --color-paper: #16130f;
+  --color-ink: #ece7db;
+  --color-accent: #d0563c;
+  --color-muted: #a39b8b;
+  --color-band: #0d0b08;
+  --color-bandfg: #ece7db;
 }
 
 html {
