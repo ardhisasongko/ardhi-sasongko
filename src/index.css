@@ -11,12 +11,33 @@
   --font-mono: "IBM Plex Mono", ui-monospace, monospace;
 }
 
+@media (prefers-color-scheme: dark) {
+  :root:not(.light) {
+    --color-paper: #141210;
+    --color-ink: #f5f2ea;
+    --color-muted: #9a9385;
+  }
+}
+
+html.light {
+  --color-paper: #f5f2ea;
+  --color-ink: #1b1813;
+  --color-muted: #6e675c;
+}
+
+html.dark {
+  --color-paper: #141210;
+  --color-ink: #f5f2ea;
+  --color-muted: #9a9385;
+}
+
 html {
   scroll-behavior: smooth;
 }
 
 body {
   @apply bg-paper font-sans text-ink antialiased;
+  transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 ::selection {
