@@ -59,7 +59,7 @@ export const capabilities = [
   },
   {
     title: "Backend & Data",
-    items: ["Supabase — Postgres, Auth, RLS, Realtime", "Prisma", "Hono", "Express"],
+    items: ["Supabase (Postgres, Auth, RLS, Realtime)", "Prisma", "Hono", "Express"],
   },
   {
     title: "Infra & Edge",
@@ -73,19 +73,19 @@ export const capabilities = [
 
 export const principles = [
   {
-    title: "Ter-deploy lebih penting daripada demo.",
-    body: "Setiap project di halaman ini hidup di production dan punya pengguna nyata — sekolah, warga, komunitas belajar. Bukan screenshot di localhost.",
+    title: "Yang penting jalan, bukan sekadar screenshot.",
+    body: "Kelima project di halaman ini hidup di internet dan punya pengguna nyata: sekolah, siswa, warga RT. Kalau ada yang mati, halaman ini yang pertama saya perbarui.",
   },
   {
-    title: "Free tier bukan berarti murahan.",
-    body: "Arsitektur edge-first: Cloudflare dan Supabase menangani beban produksi tanpa tagihan server bulanan. Hemat biaya adalah fitur arsitektur, bukan kebetulan.",
+    title: "Bisa jalan di free tier, kenapa bayar server?",
+    body: "Cloudflare dan Supabase menangani seluruh pemakaian di atas tanpa tagihan bulanan. Hemat biaya itu bagian dari rancangan, bukan kebetulan.",
   },
   {
-    title: "Skala nyata sejak hari pertama.",
-    body: "Setiap sistem dirancang untuk pemakaian nyata: submit idempoten, draft tersimpan lokal saat koneksi putus, dan antarmuka yang bisa dioperasikan siapa saja.",
+    title: "Dipakai bareng-bareng itu urusan lain.",
+    body: "Aplikasi kas dan iuran dipakai banyak orang hampir bersamaan. Makanya datanya aman saat koneksi putus, klik dua kali tidak menduplikasi catatan, dan alurnya bisa diikuti pengguna baru.",
   },
   {
-    title: "Framework hanya bila perlu.",
-    body: "Ada masalah yang cukup diselesaikan satu file HTML tanpa build step. Tool dipilih karena masalahnya, bukan karena trennya.",
+    title: "Kadang cukup satu file HTML.",
+    body: "Ada landing page korporat yang saya selesaikan tanpa build process sama sekali. Pilihan tool ngikutin masalahnya, bukan tren framework.",
   },
 ];

@@ -42,9 +42,9 @@ function SectionHead({ num, title, note }: { num: string; title: string; note?: 
 
 function Header() {
   const nav = [
-    ["Karya", "#karya"],
+    ["Portofolio", "#karya"],
     ["Keahlian", "#keahlian"],
-    ["Pendekatan", "#pendekatan"],
+    ["Cara kerja", "#pendekatan"],
     ["Kontak", "#kontak"],
   ];
   return (
@@ -83,7 +83,7 @@ function Hero() {
           transition={{ duration: 0.6 }}
           className="flex items-baseline justify-between pt-10 pb-6 font-mono text-[11px] tracking-[0.2em] uppercase text-muted"
         >
-          <span>Full-stack Developer — EdTech</span>
+          <span>Full-stack Developer</span>
           <span className="hidden sm:inline">Indonesia · UTC+7</span>
         </motion.div>
 
@@ -93,16 +93,17 @@ function Hero() {
           transition={{ duration: 1, delay: 0.15, ease: EASE }}
           className="font-display text-[clamp(2.9rem,8.5vw,7.5rem)] leading-[0.98] tracking-[-0.02em] font-light"
         >
-          Education software{" "}
-          <em className="text-accent italic">that actually gets&nbsp;used.</em>
+          Saya bikin website yang{" "}
+          <em className="text-accent italic">benar-benar dipakai</em> orang.
         </motion.h1>
 
         <div className="grid gap-10 border-t border-ink/15 py-10 md:grid-cols-12">
           <Reveal delay={0.3} className="md:col-span-7">
             <p className="max-w-xl text-lg leading-relaxed text-muted">
-              Dari sistem kas warga dan iuran sampah sampai learning management system dan portal
-              sekolah — saya merancang, membangun, dan men-deploy produk yang benar-benar dipakai
-              sehari-hari. Cepat, fungsional, dan mudah digunakan siapa saja.
+              Portal sekolah di Megamendung, LMS belajar bahasa Inggris, sampai aplikasi kas
+              kematian dan iuran sampah untuk warga RT di Ciletuh. Semuanya saya kerjakan dari nol:
+              desain, koding, sampai online. Prinsipnya satu, fungsional, cepat, dan mudah dipakai
+              siapa saja.
             </p>
           </Reveal>
           <Reveal delay={0.4} className="md:col-span-5 md:text-right">
@@ -110,7 +111,7 @@ function Hero() {
               href="#karya"
               className="inline-flex items-center gap-2 font-mono text-xs tracking-[0.2em] uppercase"
             >
-              Lihat karya terpilih
+              Lihat portofolio
               <span aria-hidden>↓</span>
             </a>
           </Reveal>
@@ -197,12 +198,13 @@ function Capabilities() {
         <div className="grid gap-12 pt-12 md:grid-cols-12">
           <Reveal className="md:col-span-5">
             <p className="font-display text-2xl leading-snug font-light sm:text-3xl">
-              Satu bahasa dari database sampai pixel:{" "}
-              <em className="text-accent italic">TypeScript.</em>
+              Semua pakai satu bahasa:{" "}
+              <em className="text-accent italic">TypeScript</em>, dari database sampai tampilan.
             </p>
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-muted">
-              Saya memilih tool berdasarkan masalahnya — kadang monorepo lengkap dengan testing di
-              setiap lapisan, kadang cukup satu file HTML tanpa build.
+              Kalau masalahnya sederhana, jawabannya HTML murni tanpa build. Kalau memang perlu,
+              saya pasang monorepo lengkap dengan test di tiap lapisan. Tool mengikuti masalah,
+              bukan tren.
             </p>
           </Reveal>
           <div className="grid gap-x-8 gap-y-10 sm:grid-cols-2 md:col-span-7">
@@ -233,9 +235,9 @@ function Approach() {
           <div className="flex items-baseline justify-between gap-4 border-b border-paper/20 pb-4">
             <h2 className="font-mono text-xs tracking-[0.25em] uppercase text-paper">
               <span className="mr-3 text-accent">03</span>
-              Pendekatan
+              Cara Kerja
             </h2>
-            <span className="font-mono text-xs text-paper/60">Cara saya bekerja</span>
+            <span className="font-mono text-xs text-paper/60">4 hal yang saya pegang</span>
           </div>
         </Reveal>
         <ol className="mt-4">
@@ -275,13 +277,14 @@ function Contact() {
         <SectionHead num="04" title="Kontak" />
         <Reveal>
           <p className="pt-16 font-display text-[clamp(2.5rem,7vw,6rem)] leading-[1.02] font-light tracking-[-0.01em]">
-            Ada proyek pendidikan <em className="text-accent italic">yang harus jadi?</em>
+            Punya rencana website? <em className="text-accent italic">Cerita saja.</em>
           </p>
         </Reveal>
         <Reveal delay={0.15}>
           <p className="mt-6 max-w-lg text-lg leading-relaxed text-muted">
-            Saya terbuka untuk membangun website sekolah, platform pembelajaran, sistem ujian, atau
-            produk web lainnya. Ceritakan kebutuhannya — saya bantu wujudkan sampai ter-deploy.
+            Biasanya saya ditunjuk untuk portal sekolah, aplikasi kas dan iuran warga, atau
+            platform belajar. Kirim email atau WhatsApp, kita bahas kebutuhannya lalu saya
+            kerjakan sampai online.
           </p>
         </Reveal>
         <Reveal delay={0.25}>
@@ -313,7 +316,7 @@ function Footer() {
     <footer className="border-t border-ink/15">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-5 py-8 font-mono text-[11px] tracking-[0.15em] uppercase text-muted sm:px-8">
         <span>© 2026 Ardhi Sasongko</span>
-        <span className="hidden md:inline">React + Tailwind — siap deploy ke Cloudflare Pages</span>
+        <span className="hidden md:inline">Dibuat dengan React + Tailwind</span>
         <a href="#top" className="hover:text-ink">
           Kembali ke atas ↑
         </a>
