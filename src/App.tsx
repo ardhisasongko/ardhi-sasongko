@@ -1,0 +1,340 @@
+import type { ReactNode } from "react";
+import { motion } from "motion/react";
+import { capabilities, contact, principles, projects } from "./data";
+
+const EASE = [0.16, 1, 0.3, 1] as [number, number, number, number];
+
+function Reveal({
+  children,
+  delay = 0,
+  className,
+}: {
+  children: ReactNode;
+  delay?: number;
+  className?: string;
+}) {
+  return (
+    <motion.div
+      className={className}
+      initial={{ opacity: 0, y: 28 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, margin: "-60px" }}
+      transition={{ duration: 0.8, delay, ease: EASE }}
+    >
+      {children}
+    </motion.div>
+  );
+}
+
+function SectionHead({ num, title, note }: { num: string; title: string; note?: string }) {
+  return (
+    <Reveal>
+      <div className="flex items-baseline justify-between gap-4 border-b border-ink/15 pb-4">
+        <h2 className="font-mono text-xs tracking-[0.25em] uppercase">
+          <span className="mr-3 text-accent">{num}</span>
+          {title}
+        </h2>
+        {note && <span className="font-mono text-xs text-muted">{note}</span>}
+      </div>
+    </Reveal>
+  );
+}
+
+function Header() {
+  const nav = [
+    ["Karya", "#karya"],
+    ["Keahlian", "#keahlian"],
+    ["Pendekatan", "#pendekatan"],
+    ["Kontak", "#kontak"],
+  ];
+  return (
+    <header className="sticky top-0 z-50 border-b border-ink/15 bg-paper/85 backdrop-blur-sm">
+      <div className="mx-auto flex h-14 max-w-6xl items-center justify-between px-5 sm:px-8">
+        <a
+          href="#top"
+          className="font-mono text-[10px] font-medium tracking-[0.18em] uppercase sm:text-xs sm:tracking-[0.25em]"
+        >
+          Ardhi Sasongko<span className="text-accent">.</span>
+        </a>
+        <nav className="flex gap-3 sm:gap-7">
+          {nav.map(([label, href], i) => (
+            <a
+              key={href}
+              href={href}
+              className="group font-mono text-[10px] tracking-normal uppercase text-muted hover:text-ink sm:text-[11px] sm:tracking-[0.15em]"
+            >
+              <span className="mr-1 hidden text-accent sm:inline">0{i + 1}</span>
+              {label}
+            </a>
+          ))}
+        </nav>
+      </div>
+    </header>
+  );
+}
+
+function Hero() {
+  return (
+    <section id="top" className="border-b border-ink/15">
+      <div className="mx-auto max-w-6xl px-5 sm:px-8">
+        <motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ duration: 0.6 }}
+          className="flex items-baseline justify-between pt-10 pb-6 font-mono text-[11px] tracking-[0.2em] uppercase text-muted"
+        >
+          <span>Full-stack Developer — EdTech</span>
+          <span className="hidden sm:inline">Indonesia · UTC+7</span>
+        </motion.div>
+
+        <motion.h1
+          initial={{ opacity: 0, y: 40 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 1, delay: 0.15, ease: EASE }}
+          className="font-display text-[clamp(2.9rem,8.5vw,7.5rem)] leading-[0.98] tracking-[-0.02em] font-light"
+        >
+          Education software{" "}
+          <em className="text-accent italic">that actually gets&nbsp;used.</em>
+        </motion.h1>
+
+        <div className="grid gap-10 border-t border-ink/15 py-10 md:grid-cols-12">
+          <Reveal delay={0.3} className="md:col-span-7">
+            <p className="max-w-xl text-lg leading-relaxed text-muted">
+              Dari platform ujian ANBK untuk 2.000 siswa serentak sampai web latihan CPNS — saya
+              merancang, membangun, dan men-deploy produk yang benar-benar beroperasi di sekolah dan
+              komunitas belajar Indonesia. Semuanya sanggup jalan di free tier.
+            </p>
+          </Reveal>
+          <Reveal delay={0.4} className="md:col-span-5 md:text-right">
+            <a
+              href="#karya"
+              className="inline-flex items-center gap-2 font-mono text-xs tracking-[0.2em] uppercase"
+            >
+              Lihat karya terpilih
+              <span aria-hidden>↓</span>
+            </a>
+          </Reveal>
+        </div>
+
+        <Reveal delay={0.45}>
+          <dl className="grid grid-cols-2 gap-y-6 border-t border-ink/15 py-8 font-mono text-xs sm:grid-cols-4">
+            {[
+              ["Produk ter-deploy", "06"],
+              ["Stack utama", "TS · Edge"],
+              ["Status", "Terbuka untuk proyek"],
+              ["GitHub", "@ardhisasongko"],
+            ].map(([label, value]) => (
+              <div key={label}>
+                <dt className="tracking-[0.2em] uppercase text-muted">{label}</dt>
+                <dd className="mt-2 flex items-center gap-2 text-sm normal-case">
+                  {label === "Status" && (
+                    <span className="inline-block size-1.5 rounded-full bg-accent" />
+                  )}
+                  {value}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </Reveal>
+      </div>
+    </section>
+  );
+}
+
+function Work() {
+  return (
+    <section id="karya" className="border-b border-ink/15 scroll-mt-14">
+      <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8">
+        <SectionHead num="01" title="Karya Terpilih" note="2026" />
+        <ul>
+          {projects.map((p, i) => (
+            <li key={p.name}>
+              <Reveal delay={i * 0.05}>
+                <a
+                  href={p.href}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="group grid grid-cols-12 items-start gap-x-4 gap-y-2 border-b border-ink/15 py-7 transition-colors hover:bg-ink/[0.04]"
+                >
+                  <span className="col-span-2 font-mono text-xs text-muted sm:col-span-1">
+                    0{i + 1}
+                  </span>
+                  <div className="col-span-10 sm:col-span-6">
+                    <h3 className="font-display text-2xl leading-snug font-normal group-hover:text-accent sm:text-[1.7rem]">
+                      {p.name}
+                    </h3>
+                    <p className="mt-2 max-w-md text-sm leading-relaxed text-muted">{p.desc}</p>
+                  </div>
+                  <p className="col-span-9 col-start-3 font-mono text-[11px] leading-relaxed tracking-wide text-muted sm:col-span-3 sm:col-start-auto">
+                    {p.stack}
+                  </p>
+                  <div className="col-span-12 flex items-center justify-between font-mono text-[11px] tracking-[0.15em] uppercase sm:col-span-2 sm:flex-col sm:items-end sm:justify-start sm:gap-1">
+                    <span className="text-muted">{p.year}</span>
+                    <span className="flex items-center gap-1.5 text-ink">
+                      {p.live ? "Live" : "Repo"}
+                      <span
+                        aria-hidden
+                        className="inline-block transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                      >
+                        ↗
+                      </span>
+                    </span>
+                  </div>
+                </a>
+              </Reveal>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  );
+}
+
+function Capabilities() {
+  return (
+    <section id="keahlian" className="border-b border-ink/15 scroll-mt-14">
+      <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8">
+        <SectionHead num="02" title="Keahlian" />
+        <div className="grid gap-12 pt-12 md:grid-cols-12">
+          <Reveal className="md:col-span-5">
+            <p className="font-display text-2xl leading-snug font-light sm:text-3xl">
+              Satu bahasa dari database sampai pixel:{" "}
+              <em className="text-accent italic">TypeScript.</em>
+            </p>
+            <p className="mt-5 max-w-sm text-sm leading-relaxed text-muted">
+              Saya memilih tool berdasarkan masalahnya — kadang monorepo lengkap dengan testing di
+              setiap lapisan, kadang cukup satu file HTML tanpa build.
+            </p>
+          </Reveal>
+          <div className="grid gap-x-8 gap-y-10 sm:grid-cols-2 md:col-span-7">
+            {capabilities.map((c, i) => (
+              <Reveal key={c.title} delay={i * 0.08}>
+                <h3 className="border-b border-ink/15 pb-2 font-mono text-[11px] tracking-[0.2em] uppercase text-muted">
+                  {c.title}
+                </h3>
+                <ul className="mt-3 space-y-1.5 text-sm">
+                  {c.items.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function Approach() {
+  return (
+    <section id="pendekatan" className="border-b border-ink/15 bg-ink text-paper scroll-mt-14">
+      <div className="mx-auto max-w-6xl px-5 py-24 sm:px-8">
+        <Reveal>
+          <div className="flex items-baseline justify-between gap-4 border-b border-paper/20 pb-4">
+            <h2 className="font-mono text-xs tracking-[0.25em] uppercase text-paper">
+              <span className="mr-3 text-accent">03</span>
+              Pendekatan
+            </h2>
+            <span className="font-mono text-xs text-paper/60">Cara saya bekerja</span>
+          </div>
+        </Reveal>
+        <ol className="mt-4">
+          {principles.map((pr, i) => (
+            <li key={pr.title}>
+              <Reveal delay={i * 0.05}>
+                <div className="grid gap-4 border-b border-paper/15 py-10 md:grid-cols-12">
+                  <span className="font-mono text-xs text-accent md:col-span-2">
+                    0{i + 1}
+                  </span>
+                  <h3 className="font-display text-2xl leading-snug font-light sm:text-3xl md:col-span-5">
+                    {pr.title}
+                  </h3>
+                  <p className="max-w-md text-sm leading-relaxed text-paper/70 md:col-span-5">
+                    {pr.body}
+                  </p>
+                </div>
+              </Reveal>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+  );
+}
+
+function Contact() {
+  const links = [
+    ["Email", `mailto:${contact.email}`, contact.email],
+    ["GitHub", contact.github, "@ardhisasongko"],
+    ["WhatsApp", contact.whatsapp, "+62 ··· ····"],
+    ["LinkedIn", contact.linkedin, "in/ardhisasongko"],
+  ];
+  return (
+    <section id="kontak" className="scroll-mt-14">
+      <div className="mx-auto max-w-6xl px-5 py-28 sm:px-8">
+        <SectionHead num="04" title="Kontak" />
+        <Reveal>
+          <p className="pt-16 font-display text-[clamp(2.5rem,7vw,6rem)] leading-[1.02] font-light tracking-[-0.01em]">
+            Ada proyek pendidikan <em className="text-accent italic">yang harus jadi?</em>
+          </p>
+        </Reveal>
+        <Reveal delay={0.15}>
+          <p className="mt-6 max-w-lg text-lg leading-relaxed text-muted">
+            Saya terbuka untuk membangun website sekolah, platform pembelajaran, sistem ujian, atau
+            produk web lainnya. Ceritakan kebutuhannya — saya bantu wujudkan sampai ter-deploy.
+          </p>
+        </Reveal>
+        <Reveal delay={0.25}>
+          <ul className="mt-14 grid gap-px overflow-hidden border border-ink/15 sm:grid-cols-2 lg:grid-cols-4">
+            {links.map(([label, href, display]) => (
+              <li key={label}>
+                <a
+                  href={href}
+                  target={href.startsWith("http") ? "_blank" : undefined}
+                  rel="noreferrer"
+                  className="group flex h-full flex-col justify-between gap-6 p-5 transition-colors hover:bg-ink hover:text-paper"
+                >
+                  <span className="font-mono text-[11px] tracking-[0.2em] uppercase text-muted group-hover:text-paper/70">
+                    {label} ↗
+                  </span>
+                  <span className="text-sm break-all">{display}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </Reveal>
+      </div>
+    </section>
+  );
+}
+
+function Footer() {
+  return (
+    <footer className="border-t border-ink/15">
+      <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-5 py-8 font-mono text-[11px] tracking-[0.15em] uppercase text-muted sm:px-8">
+        <span>© 2026 Ardhi Sasongko</span>
+        <span className="hidden md:inline">React + Tailwind — siap deploy ke Cloudflare Pages</span>
+        <a href="#top" className="hover:text-ink">
+          Kembali ke atas ↑
+        </a>
+      </div>
+    </footer>
+  );
+}
+
+export default function App() {
+  return (
+    <>
+      <Header />
+      <main>
+        <Hero />
+        <Work />
+        <Capabilities />
+        <Approach />
+        <Contact />
+      </main>
+      <Footer />
+    </>
+  );
+}
