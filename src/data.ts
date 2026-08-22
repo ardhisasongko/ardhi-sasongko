@@ -10,56 +10,44 @@ export type Project = {
   name: string;
   desc: string;
   stack: string;
-  year: string;
   href: string;
   live?: boolean;
 };
 
-const GH = "https://github.com/ardhisasongko";
-
 export const projects: Project[] = [
   {
-    name: "CBT Platform",
-    desc: "Ujian komputer multi-sekolah bergaya ANBK — timer, anti-cheat, batch submit. Dirancang untuk 2.000 siswa serentak di free tier.",
-    stack: "React · TS · Turborepo · Supabase · Hono · CF Workers",
-    year: "2026",
-    href: `${GH}/cbt-app`,
-  },
-  {
-    name: "Latihan CPNS",
-    desc: "Bank soal SKD TWK/TIU/TKP berbasis kisi-kisi resmi Kepmenpan RB 321/2024, lengkap auth dan pembahasan.",
-    stack: "Next.js 16 · Prisma D1 · NextAuth v5",
-    year: "2026",
-    href: `${GH}/latihan_cpns`,
-  },
-  {
-    name: "Tes Diagnostik SMP",
-    desc: "Asesmen bahasa Inggris kelas 7–9 dengan analisis hasil bertenaga Gemini AI.",
-    stack: "React · Gemini API · Supabase · Express",
-    year: "2026",
-    href: "https://ardhisasongko.github.io/tes-diagostik-smp/",
+    name: "Uang Kematianku",
+    desc: "Aplikasi pencatatan dana sosial (kas kematian) RT 05/01 KP Ciletuh — aliran keuangan transparan dan rapi.",
+    stack: "React · Vite",
+    href: "https://uang-kematianku.netlify.app/",
     live: true,
   },
   {
-    name: "LMS Mr. Ole",
-    desc: "Learning management system: materi, tugas, export PDF, QR check-in, dua bahasa. Diaudit Lighthouse CI.",
-    stack: "React SPA · Supabase · i18next · Playwright",
-    year: "2026",
-    href: `${GH}/lms-MrOle`,
+    name: "Iuran Sampah",
+    desc: "Manajemen iuran bulanan warga: pendataan pembayaran tiap rumah secara akurat, menggantikan pencatatan manual.",
+    stack: "React · Vite",
+    href: "https://iuran-sampah.netlify.app/",
+    live: true,
   },
   {
-    name: "SMK AT-THAHIRIN",
-    desc: "Situs resmi sekolah dengan animasi halus, ter-deploy di Cloudflare Pages.",
+    name: "LMS M-Role",
+    desc: "Learning management system untuk mengelola materi, tugas, dan aktivitas belajar secara digital.",
+    stack: "React · Supabase · i18next · Playwright",
+    href: "https://lms-mrole.pages.dev/",
+    live: true,
+  },
+  {
+    name: "Profil SMP Plus At-Thahirin",
+    desc: "Portal sekolah terpadu yang menyajikan informasi profil, kegiatan, dan kontak untuk masyarakat umum.",
+    stack: "React · Vite",
+    href: "https://smp-at-thahirin.pages.dev/",
+    live: true,
+  },
+  {
+    name: "Profil SMK Plus At-Thahirin",
+    desc: "Website profil sekolah kejuruan yang menonjolkan program keahlian dan aktivitas siswa.",
     stack: "React · Motion · Tailwind v4",
-    year: "2026",
-    href: `${GH}/SMK-AT-THAHIRIN`,
-  },
-  {
-    name: "Gammara Mega Perkasa",
-    desc: "Landing page korporat tanpa build process — bukti tahu kapan framework tidak dibutuhkan.",
-    stack: "HTML · CSS · JS murni",
-    year: "2026",
-    href: "https://gamara-mega-perkasa-1.vercel.app",
+    href: "https://smk-at-tahirin.pages.dev/",
     live: true,
   },
 ];
@@ -86,7 +74,7 @@ export const capabilities = [
 export const principles = [
   {
     title: "Ter-deploy lebih penting daripada demo.",
-    body: "Setiap project di halaman ini hidup di production dan punya pengguna nyata — sekolah, siswa, calon ASN. Bukan screenshot di localhost.",
+    body: "Setiap project di halaman ini hidup di production dan punya pengguna nyata — sekolah, warga, komunitas belajar. Bukan screenshot di localhost.",
   },
   {
     title: "Free tier bukan berarti murahan.",
@@ -94,7 +82,7 @@ export const principles = [
   },
   {
     title: "Skala nyata sejak hari pertama.",
-    body: "CBT dirancang untuk 2.000 siswa serentak: batch submit satu request per ujian, idempotency, draft tersimpan lokal saat koneksi putus.",
+    body: "Setiap sistem dirancang untuk pemakaian nyata: submit idempoten, draft tersimpan lokal saat koneksi putus, dan antarmuka yang bisa dioperasikan siapa saja.",
   },
   {
     title: "Framework hanya bila perlu.",

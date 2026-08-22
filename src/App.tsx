@@ -100,9 +100,9 @@ function Hero() {
         <div className="grid gap-10 border-t border-ink/15 py-10 md:grid-cols-12">
           <Reveal delay={0.3} className="md:col-span-7">
             <p className="max-w-xl text-lg leading-relaxed text-muted">
-              Dari platform ujian ANBK untuk 2.000 siswa serentak sampai web latihan CPNS — saya
-              merancang, membangun, dan men-deploy produk yang benar-benar beroperasi di sekolah dan
-              komunitas belajar Indonesia. Semuanya sanggup jalan di free tier.
+              Dari sistem kas warga dan iuran sampah sampai learning management system dan portal
+              sekolah — saya merancang, membangun, dan men-deploy produk yang benar-benar dipakai
+              sehari-hari. Cepat, fungsional, dan mudah digunakan siapa saja.
             </p>
           </Reveal>
           <Reveal delay={0.4} className="md:col-span-5 md:text-right">
@@ -119,7 +119,7 @@ function Hero() {
         <Reveal delay={0.45}>
           <dl className="grid grid-cols-2 gap-y-6 border-t border-ink/15 py-8 font-mono text-xs sm:grid-cols-4">
             {[
-              ["Produk ter-deploy", "06"],
+              ["Produk ter-deploy", "05"],
               ["Stack utama", "TS · Edge"],
               ["Status", "Terbuka untuk proyek"],
               ["GitHub", "@ardhisasongko"],
@@ -145,7 +145,7 @@ function Work() {
   return (
     <section id="karya" className="border-b border-ink/15 scroll-mt-14">
       <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8">
-        <SectionHead num="01" title="Karya Terpilih" note="2026" />
+        <SectionHead num="01" title="Karya Terpilih" note="5 produk · semua live ↗" />
         <ul>
           {projects.map((p, i) => (
             <li key={p.name}>
@@ -168,8 +168,7 @@ function Work() {
                   <p className="col-span-9 col-start-3 font-mono text-[11px] leading-relaxed tracking-wide text-muted sm:col-span-3 sm:col-start-auto">
                     {p.stack}
                   </p>
-                  <div className="col-span-12 flex items-center justify-between font-mono text-[11px] tracking-[0.15em] uppercase sm:col-span-2 sm:flex-col sm:items-end sm:justify-start sm:gap-1">
-                    <span className="text-muted">{p.year}</span>
+                  <div className="col-span-12 flex items-center justify-end font-mono text-[11px] tracking-[0.15em] uppercase sm:col-span-2 sm:justify-start">
                     <span className="flex items-center gap-1.5 text-ink">
                       {p.live ? "Live" : "Repo"}
                       <span
