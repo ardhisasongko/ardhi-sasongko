@@ -145,6 +145,13 @@ function Hero() {
             </p>
           </Reveal>
           <Reveal delay={0.4} className="md:col-span-5 md:text-right">
+            <img
+              src="/ardhi.jpg"
+              alt="Foto Ardhi Sasongko"
+              width={112}
+              height={112}
+              className="mr-1 mb-6 inline-block size-24 rotate-[1.5deg] border border-ink/20 object-cover sm:size-28"
+            />
             <a
               href="#karya"
               className="inline-flex items-center gap-2 font-mono text-xs tracking-[0.2em] uppercase"
