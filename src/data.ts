@@ -11,6 +11,7 @@ export type Project = {
   stack: string;
   href: string;
   live?: boolean;
+  shot?: string;
 };
 
 export const projects: Project[] = [
@@ -19,6 +20,7 @@ export const projects: Project[] = [
     desc: 'Pencatatan dana sosial (kas kematian) RT 05/01 KP Ciletuh agar aliran keuangannya transparan dan rapi.',
     stack: 'React · Vite',
     href: 'https://uang-kematianku.netlify.app/',
+    shot: '/shots/uang-kematianku.webp',
     live: true,
   },
   {
@@ -26,6 +28,7 @@ export const projects: Project[] = [
     desc: 'Manajemen iuran bulanan warga: pendataan pembayaran tiap rumah secara akurat, menggantikan pencatatan manual.',
     stack: 'React · Vite',
     href: 'https://iuran-sampah.netlify.app/',
+    shot: '/shots/iuran-sampah.webp',
     live: true,
   },
   {
@@ -33,6 +36,7 @@ export const projects: Project[] = [
     desc: 'Learning management system untuk mengelola materi, tugas, dan aktivitas belajar secara digital.',
     stack: 'React · Supabase · i18next · Playwright',
     href: 'https://lms-mrole.pages.dev/',
+    shot: '/shots/lms-mrole.webp',
     live: true,
   },
   {
@@ -40,6 +44,7 @@ export const projects: Project[] = [
     desc: 'Portal sekolah terpadu yang menyajikan informasi profil, kegiatan, dan kontak untuk masyarakat umum.',
     stack: 'React · Vite',
     href: 'https://smp-at-thahirin.pages.dev/',
+    shot: '/shots/smp-at-thahirin.webp',
     live: true,
   },
   {
@@ -47,6 +52,7 @@ export const projects: Project[] = [
     desc: 'Website profil sekolah kejuruan yang menonjolkan program keahlian dan aktivitas siswa.',
     stack: 'React · Motion · Tailwind v4',
     href: 'https://smk-at-tahirin.pages.dev/',
+    shot: '/shots/smk-at-tahirin.webp',
     live: true,
   },
   {
@@ -61,6 +67,7 @@ export const projects: Project[] = [
     desc: 'Landing page korporat tanpa framework dan tanpa build process sama sekali: HTML, CSS, dan JavaScript polos.',
     stack: 'HTML · CSS · JavaScript',
     href: 'https://gammara-mega-perkasa.pages.dev/',
+    shot: '/shots/gammara-mega-perkasa.webp',
     live: true,
   },
   {

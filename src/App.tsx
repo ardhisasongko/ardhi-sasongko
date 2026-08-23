@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { useState } from "react";
-import { motion } from "motion/react";
+import { motion, useReducedMotion } from "motion/react";
 import { capabilities, contact, principles, projects } from "./data";
 
 const EASE = [0.16, 1, 0.3, 1] as [number, number, number, number];
@@ -14,11 +14,12 @@ function Reveal({
   delay?: number;
   className?: string;
 }) {
+  const reduce = useReducedMotion();
   return (
     <motion.div
       className={className}
-      initial={{ opacity: 0, y: 28 }}
-      whileInView={{ opacity: 1, y: 0 }}
+      initial={reduce ? false : { opacity: 0, y: 28 }}
+      whileInView={reduce ? undefined : { opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-60px" }}
       transition={{ duration: 0.8, delay, ease: EASE }}
     >
@@ -58,7 +59,7 @@ function ThemeToggle() {
     <button
       onClick={toggle}
       aria-label={dark ? "Aktifkan mode terang" : "Aktifkan mode gelap"}
-      className="flex items-center gap-1.5 rounded-sm border border-ink/15 p-1.5 font-mono text-[10px] uppercase tracking-[0.15em] text-muted transition-colors hover:border-ink/40 hover:text-ink"
+      className="flex min-h-[44px] min-w-[44px] items-center justify-center gap-1.5 rounded-sm border border-ink/15 p-2 font-mono text-[10px] uppercase tracking-[0.15em] text-muted transition-colors hover:border-ink/40 hover:text-ink"
     >
       {dark ? (
         <svg className="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden>
@@ -97,7 +98,7 @@ function Header() {
               <a
                 key={href}
                 href={href}
-                className="group font-mono text-[10px] tracking-normal uppercase text-muted hover:text-ink sm:text-[11px] sm:tracking-[0.15em]"
+                className="group flex min-h-[44px] items-center font-mono text-[10px] tracking-normal uppercase text-muted hover:text-ink sm:text-[11px] sm:tracking-[0.15em]"
               >
                 <span className="mr-1 hidden text-accent sm:inline">0{i + 1}</span>
                 {label}
@@ -112,12 +113,13 @@ function Header() {
 }
 
 function Hero() {
+  const reduce = useReducedMotion();
   return (
     <section id="top" className="border-b border-ink/15">
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
+          initial={reduce ? false : { opacity: 0 }}
+          animate={reduce ? undefined : { opacity: 1 }}
           transition={{ duration: 0.6 }}
           className="flex items-baseline justify-between pt-10 pb-6 font-mono text-[11px] tracking-[0.2em] uppercase text-muted"
         >
@@ -126,8 +128,8 @@ function Hero() {
         </motion.div>
 
         <motion.h1
-          initial={{ opacity: 0, y: 40 }}
-          animate={{ opacity: 1, y: 0 }}
+          initial={reduce ? false : { opacity: 0, y: 40 }}
+          animate={reduce ? undefined : { opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.15, ease: EASE }}
           className="font-display text-[clamp(2.9rem,8.5vw,7.5rem)] leading-[0.98] tracking-[-0.02em] font-light"
         >
@@ -205,7 +207,17 @@ function Work() {
                   <span className="col-span-2 font-mono text-xs text-muted sm:col-span-1">
                     0{i + 1}
                   </span>
-                  <div className="col-span-10 sm:col-span-6">
+                  <div className="col-span-10 sm:col-span-5">
+                    {p.shot && (
+                      <img
+                        src={p.shot}
+                        alt={`Tampilan ${p.name}`}
+                        width={1280}
+                        height={800}
+                        loading="lazy"
+                        className="mb-4 w-full max-w-sm border border-ink/15 object-cover sm:hidden"
+                      />
+                    )}
                     <h3 className="font-display text-2xl leading-snug font-normal group-hover:text-accent sm:text-[1.7rem]">
                       {p.name}
                     </h3>
@@ -214,7 +226,7 @@ function Work() {
                   <p className="col-span-9 col-start-3 font-mono text-[11px] leading-relaxed tracking-wide text-muted sm:col-span-3 sm:col-start-auto">
                     {p.stack}
                   </p>
-                  <div className="col-span-12 flex items-center justify-end font-mono text-[11px] tracking-[0.15em] uppercase sm:col-span-2 sm:justify-start">
+                  <div className="col-span-12 flex items-center justify-end font-mono text-[11px] tracking-[0.15em] uppercase sm:col-span-1 sm:justify-start">
                     <span className="flex items-center gap-1.5 text-ink">
                       {p.live ? "Live" : "Repo"}
                       <span
@@ -225,6 +237,18 @@ function Work() {
                       </span>
                     </span>
                   </div>
+                  {p.shot && (
+                    <div className="hidden sm:col-span-2 sm:block">
+                      <img
+                        src={p.shot}
+                        alt=""
+                        width={1280}
+                        height={800}
+                        loading="lazy"
+                        className="aspect-video w-full border border-ink/15 object-cover grayscale-[40%] transition duration-300 group-hover:scale-[1.02] group-hover:grayscale-0"
+                      />
+                    </div>
+                  )}
                 </a>
               </Reveal>
             </li>
@@ -355,7 +379,7 @@ function Contact() {
           <a
             href="/cv.pdf"
             download
-            className="mt-8 inline-flex items-center gap-2 font-mono text-xs tracking-[0.2em] uppercase hover:text-accent"
+            className="group mt-8 inline-flex items-center gap-2 font-mono text-xs tracking-[0.2em] uppercase hover:text-accent"
           >
             Unduh CV (PDF)
             <span aria-hidden className="transition-transform duration-300 group-hover:translate-y-0.5">↧</span>
