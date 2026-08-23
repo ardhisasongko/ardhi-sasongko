@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Ardhi Sasongko — CV</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: Georgia, "Times New Roman", serif; color: #1b1813; font-size: 9.8pt; line-height: 1.42; }
+  .page { max-width: 190mm; margin: 0 auto; padding: 14mm 0; }
+  header { border-bottom: 2.5px solid #1b1813; padding-bottom: 5mm; margin-bottom: 6mm; display: flex; justify-content: space-between; align-items: flex-end; }
+  h1 { font-size: 21pt; font-weight: normal; letter-spacing: -0.02em; }
+  h1 em { color: #b23a26; }
+  .role { font-family: "Courier New", monospace; font-size: 8.5pt; text-transform: uppercase; letter-spacing: 0.18em; color: #6e675c; margin-top: 1.5mm; }
+  .contact { font-family: "Courier New", monospace; font-size: 8.5pt; text-align: right; color: #6e675c; line-height: 1.7; }
+  .contact a { color: #1b1813; text-decoration: none; }
+  h2 { font-family: "Courier New", monospace; font-size: 9pt; text-transform: uppercase; letter-spacing: 0.2em; border-bottom: 1px solid #c9c3b4; padding-bottom: 1.5mm; margin: 4.5mm 0 2.5mm; }
+  h2 span { color: #b23a26; margin-right: 2mm; }
+  p.summary { max-width: 165mm; }
+  .proj { display: flex; gap: 4mm; margin-bottom: 2.2mm; break-inside: avoid; }
+  .proj .num { font-family: "Courier New", monospace; font-size: 8.5pt; color: #6e675c; min-width: 6mm; padding-top: 0.5mm; }
+  .proj b { font-weight: bold; }
+  .proj .stack { font-family: "Courier New", monospace; font-size: 8pt; color: #6e675c; }
+  .proj p { color: #3d382f; }
+  ul.skills { list-style: none; columns: 2; column-gap: 12mm; }
+  ul.skills li { margin-bottom: 1.8mm; break-inside: avoid; }
+  ul.skills b::after { content: ":"; }
+  ul.skills span { color: #3d382f; }
+  footer { margin-top: 7mm; border-top: 1px solid #c9c3b4; padding-top: 2.5mm; font-family: "Courier New", monospace; font-size: 8pt; color: #6e675c; display: flex; justify-content: space-between; }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div>
+      <h1>Ardhi <em>Sasongko</em></h1>
+      <div class="role">Full-stack Developer · Bogor, Indonesia</div>
+    </div>
+    <div class="contact">
+      ardhisasongko71@gmail.com<br>
+      github.com/ardhisasongko<br>
+      linkedin.com/in/ardhisasongko<br>
+      wa.me/6281298924977
+    </div>
+  </header>
+
+  <h2><span>00</span>Ringkasan</h2>
+  <p class="summary">Full-stack developer yang membangun aplikasi web benar-benar dipakai orang: portal sekolah, LMS, sistem kas warga, dan iuran sampah. Mengerjakan semuanya dari nol — desain, koding, sampai online — dengan TypeScript dari database sampai tampilan, di atas infrastruktur free tier (Cloudflare + Supabase).</p>
+
+  <h2><span>01</span>Proyek Terpilih</h2>
+  <div class="proj"><span class="num">01</span><div><b>LMS M-Role</b> · <span class="stack">React, Supabase, i18next, Playwright</span><br><p>Learning management system untuk mengelola materi, tugas, dan aktivitas belajar secara digital.</p></div></div>
+  <div class="proj"><span class="num">02</span><div><b>Uang Kematianku</b> · <span class="stack">React, Vite</span><br><p>Pencatatan dana sosial (kas kematian) RT 05/01 KP Ciletuh agar aliran keuangan transparan.</p></div></div>
+  <div class="proj"><span class="num">03</span><div><b>Iuran Sampah</b> · <span class="stack">React, Vite</span><br><p>Manajemen iuran bulanan warga: pendataan pembayaran tiap rumah, menggantikan catatan manual.</p></div></div>
+  <div class="proj"><span class="num">04</span><div><b>Portal SMP &amp; SMK Plus At-Thahirin</b> · <span class="stack">React, Vite, Motion, Tailwind v4</span><br><p>Dua website profil sekolah: informasi profil, program keahlian, kegiatan, dan kontak.</p></div></div>
+  <div class="proj"><span class="num">05</span><div><b>Tes Diagnostik SMP</b> · <span class="stack">TypeScript, Vite</span><br><p>Tes diagnostik bahasa Inggris online kelas 7–9 untuk memetakan kemampuan awal siswa.</p></div></div>
+  <div class="proj"><span class="num">06</span><div><b>Landing Page PT Gammara Mega Perkasa</b> · <span class="stack">HTML, CSS, JavaScript</span><br><p>Landing page korporat tanpa framework dan tanpa build process sama sekali.</p></div></div>
+  <div class="proj"><span class="num">07</span><div><b>Coding Agent Telegram</b> · <span class="stack">TypeScript, Cloudflare Workers</span><br><p>Bot Telegram untuk mengawal coding agent dari HP: kirim instruksi, terima laporan di chat.</p></div></div>
+
+  <h2><span>02</span>Keahlian</h2>
+  <ul class="skills">
+    <li><b>Frontend</b><br><span>TypeScript, React 19, Next.js App Router, Tailwind CSS v4, Motion</span></li>
+    <li><b>Backend &amp; Data</b><br><span>Supabase (Postgres, Auth, RLS, Realtime), Prisma, Hono, Express</span></li>
+    <li><b>Infra &amp; Edge</b><br><span>Cloudflare Workers/Pages/D1/R2, pnpm Workspaces + Turborepo, OpenNext</span></li>
+    <li><b>Kualitas &amp; AI</b><br><span>Vitest, Playwright, Lighthouse CI, i18n, Gemini API</span></li>
+  </ul>
+
+  <h2><span>03</span>Pelatihan &amp; Sertifikasi</h2>
+  <ul class="skills">
+    <li><b>CS50x</b><br><span>Harvard University (edX)</span></li>
+    <li><b>Jabar Coding Camp</b><br><span>Bootcamp pemrograman Pemerintah Jabar</span></li>
+    <li><b>Back-End Expert</b><br><span>Dicoding Indonesia</span></li>
+  </ul>
+
+  <footer>
+    <span>Sumber terbaru selalu di ardhi-portfolio.pages.dev</span>
+    <span>Portofolio · 2026</span>
+  </footer>
+</div>
+</body>
+</html>

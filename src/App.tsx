@@ -351,6 +351,16 @@ function Contact() {
             ))}
           </ul>
         </Reveal>
+        <Reveal delay={0.35}>
+          <a
+            href="/cv.pdf"
+            download
+            className="mt-8 inline-flex items-center gap-2 font-mono text-xs tracking-[0.2em] uppercase hover:text-accent"
+          >
+            Unduh CV (PDF)
+            <span aria-hidden className="transition-transform duration-300 group-hover:translate-y-0.5">↧</span>
+          </a>
+        </Reveal>
       </div>
     </section>
   );
