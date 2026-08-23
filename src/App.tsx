@@ -306,7 +306,7 @@ function Contact() {
   const links = [
     ["Email", `mailto:${contact.email}`, contact.email],
     ["GitHub", contact.github, "@ardhisasongko"],
-    ["WhatsApp", contact.whatsapp, "+62 ··· ····"],
+    ["WhatsApp", `https://wa.me/${contact.whatsapp.replace(/^0/, "62")}`, "+62 812-9892-4977"],
     ["LinkedIn", contact.linkedin, "in/ardhisasongko"],
   ];
   return (
