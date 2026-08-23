@@ -158,7 +158,7 @@ function Hero() {
         <Reveal delay={0.45}>
           <dl className="grid grid-cols-2 gap-y-6 border-t border-ink/15 py-8 font-mono text-xs sm:grid-cols-4">
             {[
-              ["Produk live", "05"],
+              ["Produk live", "06"],
               ["Stack utama", "React · TypeScript"],
               ["Status", "Terbuka untuk proyek"],
               ["GitHub", "@ardhisasongko"],
@@ -184,7 +184,7 @@ function Work() {
   return (
     <section id="karya" className="border-b border-ink/15 scroll-mt-14">
       <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8">
-        <SectionHead num="01" title="Portofolio" note="5 produk · semua live ↗" />
+        <SectionHead num="01" title="Portofolio" note="8 project · 6 live · 2 repo ↗" />
         <ul>
           {projects.map((p, i) => (
             <li key={p.name}>

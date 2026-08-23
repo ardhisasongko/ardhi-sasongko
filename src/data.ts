@@ -50,6 +50,26 @@ export const projects: Project[] = [
     href: "https://smk-at-tahirin.pages.dev/",
     live: true,
   },
+  {
+    name: "Tes Diagnostik SMP",
+    desc: "Tes diagnostik bahasa Inggris online untuk kelas 7–9 SMP Plus At-Thahirin; dipakai sekolah untuk memetakan kemampuan awal siswa.",
+    stack: "TypeScript · Vite",
+    href: "https://ardhisasongko.github.io/tes-diagostik-smp/",
+    live: true,
+  },
+  {
+    name: "Gamara Mega Perkasa",
+    desc: "Landing page korporat tanpa framework dan tanpa build process sama sekali: HTML, CSS, dan JavaScript polos.",
+    stack: "HTML · CSS · JavaScript",
+    href: "https://gamara-mega-perkasa-1.vercel.app/",
+    live: true,
+  },
+  {
+    name: "Coding Agent Telegram",
+    desc: "Bot Telegram untuk mengawal coding agent dari HP: kirim instruksi, terima laporan kerjanya langsung di chat.",
+    stack: "TypeScript · Cloudflare Workers",
+    href: "https://github.com/ardhisasongko/coding-agent-telegram",
+  },
 ];
 
 export const capabilities = [
@@ -74,7 +94,7 @@ export const capabilities = [
 export const principles = [
   {
     title: "Yang penting jalan, bukan sekadar screenshot.",
-    body: "Kelima project di halaman ini hidup di internet dan punya pengguna nyata: sekolah, siswa, warga RT. Kalau ada yang mati, halaman ini yang pertama saya perbarui.",
+    body: "Sebagian besar project di halaman ini hidup di internet dan punya pengguna nyata: sekolah, siswa, warga RT. Kalau ada yang mati, halaman ini yang pertama saya perbarui.",
   },
   {
     title: "Bisa jalan di free tier, kenapa bayar server?",
