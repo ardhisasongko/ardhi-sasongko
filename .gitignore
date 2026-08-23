@@ -4,3 +4,4 @@ dist
 .dev.vars
 C:\Users\*
 .playwright-mcp/
+tsconfig.tsbuildinfo

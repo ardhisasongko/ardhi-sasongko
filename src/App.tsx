@@ -52,7 +52,6 @@ function ThemeToggle() {
     setDark(next);
     localStorage.setItem("theme", next ? "dark" : "light");
     document.documentElement.classList.toggle("dark", next);
-    document.documentElement.classList.toggle("light", !next);
   };
 
   return (
