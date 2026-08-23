@@ -61,7 +61,7 @@ export const projects: Project[] = [
     name: "Gamara Mega Perkasa",
     desc: "Landing page korporat tanpa framework dan tanpa build process sama sekali: HTML, CSS, dan JavaScript polos.",
     stack: "HTML · CSS · JavaScript",
-    href: "https://gamara-mega-perkasa-1.vercel.app/",
+    href: "https://gammara-mega-perkasa.pages.dev/",
     live: true,
   },
   {
