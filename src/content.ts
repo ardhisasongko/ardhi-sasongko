@@ -244,7 +244,7 @@ const id: Dict = {
   hero: {
     role: "Full-stack Developer",
     location: "Indonesia · UTC+7",
-    h1: ["Saya bikin website yang ", "benar-benar dipakai", " orang"],
+    h1: ["I build websites people ", "actually use", ""],
     about:
       "Portal sekolah di Megamendung, aplikasi ulangan online, LMS belajar bahasa Inggris, sampai aplikasi kas kematian dan iuran sampah untuk warga RT di Ciletuh. Di luar itu saya menjual dua produk jadi: WebsiteSekolahAI untuk sekolah dan UndanganKita untuk undangan pernikahan digital. Semuanya saya kerjakan dari nol: desain, koding, sampai online. Prinsipnya satu, fungsional, cepat, dan mudah dipakai siapa saja.",
     photoAlt: "Foto Ardhi Sasongko",
