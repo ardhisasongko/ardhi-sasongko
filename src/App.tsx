@@ -21,7 +21,7 @@ function Reveal({
       initial={reduce ? false : { opacity: 0, y: 28 }}
       whileInView={reduce ? undefined : { opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-60px" }}
-      transition={{ duration: 0.8, delay, ease: EASE }}
+      transition={{ duration: 0.6, delay, ease: EASE }}
     >
       {children}
     </motion.div>
@@ -58,7 +58,7 @@ function ThemeToggle({ c }: { c: Dict }) {
     <button
       onClick={toggle}
       aria-label={dark ? c.theme.toLight : c.theme.toDark}
-      className="flex min-h-[44px] min-w-[44px] items-center justify-center gap-1.5 rounded-sm border border-ink/15 p-2 font-mono text-[10px] uppercase tracking-[0.15em] text-muted transition-colors hover:border-ink/40 hover:text-ink"
+      className="flex min-h-[44px] min-w-[44px] items-center justify-center gap-1.5 rounded-sm border border-ink/15 p-2 font-mono text-[11px] uppercase tracking-[0.15em] text-muted transition-colors hover:border-ink/40 hover:text-ink"
     >
       {dark ? (
         <svg className="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden>
@@ -80,7 +80,7 @@ function LangToggle({ lang, onLang }: { lang: Lang; onLang: (lang: Lang) => void
     <button
       onClick={() => onLang(next)}
       aria-label={content[lang].langAria}
-      className="flex min-h-[44px] min-w-[44px] items-center justify-center gap-1.5 rounded-sm border border-ink/15 p-2 font-mono text-[10px] uppercase tracking-[0.15em] text-muted transition-colors hover:border-ink/40 hover:text-ink"
+      className="flex min-h-[44px] min-w-[44px] items-center justify-center gap-1.5 rounded-sm border border-ink/15 p-2 font-mono text-[11px] uppercase tracking-[0.15em] text-muted transition-colors hover:border-ink/40 hover:text-ink"
     >
       <svg className="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden>
         <circle cx="12" cy="12" r="9" />
@@ -97,7 +97,7 @@ function Header({ c, lang, onLang }: { c: Dict; lang: Lang; onLang: (lang: Lang)
       <div className="mx-auto flex h-14 max-w-6xl items-center justify-between px-5 sm:px-8">
         <a
           href="#top"
-          className="font-mono text-[10px] font-medium tracking-[0.18em] uppercase sm:text-xs sm:tracking-[0.25em]"
+          className="font-mono text-[11px] font-medium tracking-[0.18em] uppercase sm:text-xs sm:tracking-[0.25em]"
         >
           Ardhi Sasongko<span className="text-accent">.</span>
         </a>
@@ -143,7 +143,7 @@ function Hero({ c }: { c: Dict }) {
         <motion.h1
           initial={reduce ? false : { opacity: 0, y: 40 }}
           animate={reduce ? undefined : { opacity: 1, y: 0 }}
-          transition={{ duration: 1, delay: 0.15, ease: EASE }}
+          transition={{ duration: 0.6, delay: 0.15, ease: EASE }}
           className="font-display text-[clamp(2.9rem,8.5vw,7.5rem)] leading-[0.98] tracking-[-0.02em] font-light"
         >
           {pre}
@@ -249,7 +249,7 @@ function Work({ c }: { c: Dict }) {
                         width={1280}
                         height={800}
                         loading="lazy"
-                        className="aspect-video w-full border border-ink/15 object-cover grayscale-[40%] transition duration-300 group-hover:scale-[1.02] group-hover:grayscale-0"
+                        className="aspect-video w-full border border-ink/15 object-cover grayscale-[40%] transition duration-300 group-hover:grayscale-0"
                       />
                     </div>
                   )}

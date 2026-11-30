@@ -22,13 +22,13 @@ const en = {
   hero: {
     role: "Full-stack Developer",
     location: "Indonesia · UTC+7",
-    h1: ["I build websites people ", "actually use", "."],
+    h1: ["I build websites people ", "actually use", ""],
     about:
       "A school portal in Megamendung, an English-learning LMS, down to death-benefit and waste-fee apps for an RT neighborhood in Ciletuh. I do it all from scratch: design, code, deployment. One principle: functional, fast, and easy for anyone to use.",
     photoAlt: "Photo of Ardhi Sasongko",
     cta: "View portfolio",
     stats: [
-      ["Live products", "06"],
+      ["Live products", "07"],
       ["Main stack", "React · TypeScript"],
       ["Status", "Open for projects"],
       ["GitHub", "@ardhisasongko"],
@@ -36,7 +36,7 @@ const en = {
   },
   work: {
     title: "Portfolio",
-    note: "8 projects · 6 live · 2 repos ↗",
+    note: "8 projects · 7 live · 1 repo ↗",
     live: "Live",
     repo: "Repo",
     shotAlt: (name: string) => `Preview of ${name}`,
@@ -132,26 +132,26 @@ const en = {
     note: "4 things I stand by",
     principles: [
       {
-        title: "Working beats screenshots.",
+        title: "Working beats screenshots",
         body: "Most projects on this page live on the internet with real users: schools, students, neighbors. If something breaks, this page is the first place I update.",
       },
       {
-        title: "Runs on the free tier? Why pay for servers.",
+        title: "Runs on the free tier? Why pay for servers",
         body: "Cloudflare and Supabase handle everything above with zero monthly bills. Cost savings is part of the design, not coincidence.",
       },
       {
-        title: "Shared use is a different problem.",
+        title: "Shared use is a different problem",
         body: "The fund and fee apps serve many people at once. So the data survives dropped connections, double clicks don't duplicate records, and first-time users can follow the flow.",
       },
       {
-        title: "Sometimes one HTML file is enough.",
+        title: "Sometimes one HTML file is enough",
         body: "One corporate landing page shipped with no build process at all. Tool choice follows the problem, not framework trends.",
       },
     ],
   },
   contact: {
     title: "Contact",
-    h1: ["Got a website in mind? ", "Just tell me.", ""],
+    h1: ["Got a website in mind? ", "Just tell me", ""],
     body: "I'm usually brought in for school portals, community fund and fee apps, or learning platforms. Send an email or WhatsApp, we'll talk it through and I'll take it live.",
     cv: "Download CV (PDF)",
   },
@@ -178,13 +178,13 @@ const id: Dict = {
   hero: {
     role: "Full-stack Developer",
     location: "Indonesia · UTC+7",
-    h1: ["Saya bikin website yang ", "benar-benar dipakai", " orang."],
+    h1: ["Saya bikin website yang ", "benar-benar dipakai", " orang"],
     about:
       "Portal sekolah di Megamendung, LMS belajar bahasa Inggris, sampai aplikasi kas kematian dan iuran sampah untuk warga RT di Ciletuh. Semuanya saya kerjakan dari nol: desain, koding, sampai online. Prinsipnya satu, fungsional, cepat, dan mudah dipakai siapa saja.",
     photoAlt: "Foto Ardhi Sasongko",
     cta: "Lihat portofolio",
     stats: [
-      ["Produk live", "06"],
+      ["Produk live", "07"],
       ["Stack utama", "React · TypeScript"],
       ["Status", "Terbuka untuk proyek"],
       ["GitHub", "@ardhisasongko"],
@@ -192,7 +192,7 @@ const id: Dict = {
   },
   work: {
     title: "Portofolio",
-    note: "8 project · 6 live · 2 repo ↗",
+    note: "8 project · 7 live · 1 repo ↗",
     live: "Live",
     repo: "Repo",
     shotAlt: (name: string) => `Tampilan ${name}`,
@@ -288,7 +288,7 @@ const id: Dict = {
     note: "4 hal yang saya pegang",
     principles: [
       {
-        title: "Yang penting jalan, bukan sekadar screenshot.",
+        title: "Yang penting jalan, bukan sekadar screenshot",
         body: "Sebagian besar project di halaman ini hidup di internet dan punya pengguna nyata: sekolah, siswa, warga RT. Kalau ada yang mati, halaman ini yang pertama saya perbarui.",
       },
       {
@@ -296,18 +296,18 @@ const id: Dict = {
         body: "Cloudflare dan Supabase menangani seluruh pemakaian di atas tanpa tagihan bulanan. Hemat biaya itu bagian dari rancangan, bukan kebetulan.",
       },
       {
-        title: "Dipakai bareng-bareng itu urusan lain.",
+        title: "Dipakai bareng-bareng itu urusan lain",
         body: "Aplikasi kas dan iuran dipakai banyak orang hampir bersamaan. Makanya datanya aman saat koneksi putus, klik dua kali tidak menduplikasi catatan, dan alurnya bisa diikuti pengguna baru.",
       },
       {
-        title: "Kadang cukup satu file HTML.",
+        title: "Kadang cukup satu file HTML",
         body: "Ada landing page korporat yang saya selesaikan tanpa build process sama sekali. Pilihan tool ngikutin masalahnya, bukan tren framework.",
       },
     ],
   },
   contact: {
     title: "Kontak",
-    h1: ["Punya rencana website? ", "Cerita saja.", ""],
+    h1: ["Punya rencana website? ", "Cerita saja", ""],
     body: "Biasanya saya ditunjuk untuk portal sekolah, aplikasi kas dan iuran warga, atau platform belajar. Kirim email atau WhatsApp, kita bahas kebutuhannya lalu saya kerjakan sampai online.",
     cv: "Unduh CV (PDF)",
   },
