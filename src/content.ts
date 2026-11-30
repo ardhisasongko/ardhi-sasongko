@@ -101,6 +101,7 @@ const en = {
         desc: "The WebsiteSekolahAI offer page: a complete school system — attendance, CBT exams, and report cards — for schools going digital without the hassle.",
         stack: "HTML · CSS · JavaScript",
         href: "https://websitesekolahai.pages.dev/",
+        shot: "/shots/websitesekolahai.webp",
         live: true,
       },
       {
@@ -108,6 +109,7 @@ const en = {
         desc: "Digital wedding invitations in Indonesian ethnic themes, a one-time Rp99k, with a guest and RSVP dashboard.",
         stack: "HTML · CSS · JavaScript",
         href: "https://undangankita-zof.pages.dev/",
+        shot: "/shots/undangankita.webp",
         live: true,
       },
       {
@@ -115,6 +117,7 @@ const en = {
         desc: "Cash ledger for RT 05/01 KP Ciletuh: tidy, transparent neighborhood fund records anyone can check.",
         stack: "JavaScript · Cloudflare Pages · D1",
         href: "https://kas-warga-rt51.pages.dev/",
+        shot: "/shots/kas-warga-rt51.webp",
         live: true,
       },
       {
@@ -122,6 +125,7 @@ const en = {
         desc: "Online English exam app for grade 7 at SMP Plus At-Thahirin: questions, submission, and scores in one simple phone-friendly flow.",
         stack: "JavaScript · Cloudflare Pages · Turso",
         href: "https://ulangan-harian-inggris.pages.dev/",
+        shot: "/shots/ulangan-harian-inggris.webp",
         live: true,
       },
       {
@@ -129,6 +133,7 @@ const en = {
         desc: "Online English exam app for grade 8 at SMP Plus At-Thahirin: questions, submission, and scores in one simple phone-friendly flow.",
         stack: "JavaScript · Cloudflare Pages · Turso",
         href: "https://ulangan-inggris-kelas8.pages.dev/",
+        shot: "/shots/ulangan-inggris-kelas8.webp",
         live: true,
       },
       {
@@ -136,6 +141,7 @@ const en = {
         desc: "Online English exam app for grade 9 at SMP Plus At-Thahirin: a straight one-tap submit flow that keeps the best score from retakes.",
         stack: "JavaScript · Cloudflare Pages · Turso",
         href: "https://ulangan-inggris-kelas9.pages.dev/",
+        shot: "/shots/ulangan-inggris-kelas9.webp",
         live: true,
       },
       {
@@ -143,6 +149,7 @@ const en = {
         desc: "Facilitator panel for the PKGSD-MBI elementary-teacher training: tracking worksheets, teaching-practice videos, and assessments for 28 participants.",
         stack: "React · TypeScript · Cloudflare D1",
         href: "https://pkgsd-mbi.pages.dev/",
+        shot: "/shots/pkgsd-mbi.webp",
         live: true,
       },
       {
@@ -150,6 +157,7 @@ const en = {
         desc: "English olympiad practice site for junior-high students preparing for achievement competitions.",
         stack: "HTML · CSS · JavaScript",
         href: "https://latihan-olimpiade-inggris-smp.pages.dev/",
+        shot: "/shots/latihan-olimpiade-inggris-smp.webp",
         live: true,
       },
       {
@@ -157,6 +165,7 @@ const en = {
         desc: "A catalog of English learning games and media for classrooms and teacher training: a shelf of interactive pieces behind one door.",
         stack: "",
         href: "https://media-pkgsd-mbi.pages.dev/",
+        shot: "/shots/media-pkgsd-mbi.webp",
         live: true,
       },
     ],
@@ -314,6 +323,7 @@ const id: Dict = {
         desc: "Halaman penawaran WebsiteSekolahAI: sistem sekolah lengkap — presensi, ujian CBT, dan rapor — untuk sekolah yang ingin digital tanpa ribet.",
         stack: "HTML · CSS · JavaScript",
         href: "https://websitesekolahai.pages.dev/",
+        shot: "/shots/websitesekolahai.webp",
         live: true,
       },
       {
@@ -321,6 +331,7 @@ const id: Dict = {
         desc: "Layanan undangan pernikahan digital bertema adat Nusantara, sekali bayar Rp99 ribu, lengkap dengan dashboard tamu dan RSVP.",
         stack: "HTML · CSS · JavaScript",
         href: "https://undangankita-zof.pages.dev/",
+        shot: "/shots/undangankita.webp",
         live: true,
       },
       {
@@ -328,6 +339,7 @@ const id: Dict = {
         desc: "Aplikasi kas warga RT 05/01 KP Ciletuh: pencatatan kas RT yang rapi, transparan, dan bisa dicek bersama.",
         stack: "JavaScript · Cloudflare Pages · D1",
         href: "https://kas-warga-rt51.pages.dev/",
+        shot: "/shots/kas-warga-rt51.webp",
         live: true,
       },
       {
@@ -335,6 +347,7 @@ const id: Dict = {
         desc: "Aplikasi ulangan Bahasa Inggris online kelas 7 SMP Plus At-Thahirin: soal, pengumpulan, dan nilai dalam satu alur sederhana di HP siswa.",
         stack: "JavaScript · Cloudflare Pages · Turso",
         href: "https://ulangan-harian-inggris.pages.dev/",
+        shot: "/shots/ulangan-harian-inggris.webp",
         live: true,
       },
       {
@@ -342,6 +355,7 @@ const id: Dict = {
         desc: "Aplikasi ulangan Bahasa Inggris online kelas 8 SMP Plus At-Thahirin: soal, pengumpulan, dan nilai dalam satu alur sederhana di HP siswa.",
         stack: "JavaScript · Cloudflare Pages · Turso",
         href: "https://ulangan-inggris-kelas8.pages.dev/",
+        shot: "/shots/ulangan-inggris-kelas8.webp",
         live: true,
       },
       {
@@ -349,6 +363,7 @@ const id: Dict = {
         desc: "Aplikasi ulangan Bahasa Inggris online kelas 9 SMP Plus At-Thahirin: alur lurus satu tombol kirim, nilai terbaik disimpan dari percobaan perbaikan.",
         stack: "JavaScript · Cloudflare Pages · Turso",
         href: "https://ulangan-inggris-kelas9.pages.dev/",
+        shot: "/shots/ulangan-inggris-kelas9.webp",
         live: true,
       },
       {
@@ -356,6 +371,7 @@ const id: Dict = {
         desc: "Panel fasilitator pelatihan guru SD PKGSD-MBI Klaster 1: memantau pengumpulan LK, video praktik mengajar, dan penilaian 28 peserta.",
         stack: "React · TypeScript · Cloudflare D1",
         href: "https://pkgsd-mbi.pages.dev/",
+        shot: "/shots/pkgsd-mbi.webp",
         live: true,
       },
       {
@@ -363,6 +379,7 @@ const id: Dict = {
         desc: "Situs latihan olimpiade Bahasa Inggris untuk siswa SMP, dipakai membina peserta kompetisi prestasi.",
         stack: "HTML · CSS · JavaScript",
         href: "https://latihan-olimpiade-inggris-smp.pages.dev/",
+        shot: "/shots/latihan-olimpiade-inggris-smp.webp",
         live: true,
       },
       {
@@ -370,6 +387,7 @@ const id: Dict = {
         desc: "Katalog game dan media belajar Bahasa Inggris untuk kelas dan pelatihan guru: belasan media interaktif dalam satu pintu.",
         stack: "",
         href: "https://media-pkgsd-mbi.pages.dev/",
+        shot: "/shots/media-pkgsd-mbi.webp",
         live: true,
       },
     ],
