@@ -28,7 +28,7 @@ const en = {
     photoAlt: "Photo of Ardhi Sasongko",
     cta: "View portfolio",
     stats: [
-      ["Live products", "15"],
+      ["Live products", "16"],
       ["Main stack", "React · TypeScript"],
       ["Status", "Open for projects"],
       ["GitHub", "@ardhisasongko"],
@@ -36,7 +36,7 @@ const en = {
   },
   work: {
     title: "Portfolio",
-    note: "15 projects · 15 live ↗",
+    note: "16 projects · 16 live ↗",
     live: "Live",
     repo: "Repo",
     shotAlt: (name: string) => `Preview of ${name}`,
@@ -152,6 +152,13 @@ const en = {
         href: "https://latihan-olimpiade-inggris-smp.pages.dev/",
         live: true,
       },
+      {
+        name: "Katalog Media & Game PKGSD-MBI",
+        desc: "A catalog of English learning games and media for classrooms and teacher training: a shelf of interactive pieces behind one door.",
+        stack: "",
+        href: "https://media-pkgsd-mbi.pages.dev/",
+        live: true,
+      },
     ],
   },
   skills: {
@@ -234,7 +241,7 @@ const id: Dict = {
     photoAlt: "Foto Ardhi Sasongko",
     cta: "Lihat portofolio",
     stats: [
-      ["Produk live", "15"],
+      ["Produk live", "16"],
       ["Stack utama", "React · TypeScript"],
       ["Status", "Terbuka untuk proyek"],
       ["GitHub", "@ardhisasongko"],
@@ -242,7 +249,7 @@ const id: Dict = {
   },
   work: {
     title: "Portofolio",
-    note: "15 project · 15 live ↗",
+    note: "16 project · 16 live ↗",
     live: "Live",
     repo: "Repo",
     shotAlt: (name: string) => `Tampilan ${name}`,
@@ -356,6 +363,13 @@ const id: Dict = {
         desc: "Situs latihan olimpiade Bahasa Inggris untuk siswa SMP, dipakai membina peserta kompetisi prestasi.",
         stack: "HTML · CSS · JavaScript",
         href: "https://latihan-olimpiade-inggris-smp.pages.dev/",
+        live: true,
+      },
+      {
+        name: "Katalog Media & Game PKGSD-MBI",
+        desc: "Katalog game dan media belajar Bahasa Inggris untuk kelas dan pelatihan guru: belasan media interaktif dalam satu pintu.",
+        stack: "",
+        href: "https://media-pkgsd-mbi.pages.dev/",
         live: true,
       },
     ],
