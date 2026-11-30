@@ -42,11 +42,11 @@ const en = {
     shotAlt: (name: string) => `Preview of ${name}`,
     projects: [
       {
-        name: "Uang Kematianku",
-        desc: "Death-benefit fund bookkeeping for RT 05/01 KP Ciletuh, keeping its cash flow transparent and tidy.",
-        stack: "React · Vite",
-        href: "https://uang-kematianku.netlify.app/",
-        shot: "/shots/uang-kematianku.webp",
+        name: "WebsiteSekolahAI",
+        desc: "The WebsiteSekolahAI offer page: a complete school system — attendance, CBT exams, and report cards — for schools going digital without the hassle.",
+        stack: "HTML · CSS · JavaScript",
+        href: "https://websitesekolahai.pages.dev/",
+        shot: "/shots/websitesekolahai.webp",
         live: true,
       },
       {
@@ -97,11 +97,11 @@ const en = {
         live: true,
       },
       {
-        name: "WebsiteSekolahAI",
-        desc: "The WebsiteSekolahAI offer page: a complete school system — attendance, CBT exams, and report cards — for schools going digital without the hassle.",
-        stack: "HTML · CSS · JavaScript",
-        href: "https://websitesekolahai.pages.dev/",
-        shot: "/shots/websitesekolahai.webp",
+        name: "Uang Kematianku",
+        desc: "Death-benefit fund bookkeeping for RT 05/01 KP Ciletuh, keeping its cash flow transparent and tidy.",
+        stack: "React · Vite",
+        href: "https://uang-kematianku.netlify.app/",
+        shot: "/shots/uang-kematianku.webp",
         live: true,
       },
       {
@@ -264,11 +264,11 @@ const id: Dict = {
     shotAlt: (name: string) => `Tampilan ${name}`,
     projects: [
       {
-        name: "Uang Kematianku",
-        desc: "Pencatatan dana sosial (kas kematian) RT 05/01 KP Ciletuh agar aliran keuangannya transparan dan rapi.",
-        stack: "React · Vite",
-        href: "https://uang-kematianku.netlify.app/",
-        shot: "/shots/uang-kematianku.webp",
+        name: "WebsiteSekolahAI",
+        desc: "Halaman penawaran WebsiteSekolahAI: sistem sekolah lengkap — presensi, ujian CBT, dan rapor — untuk sekolah yang ingin digital tanpa ribet.",
+        stack: "HTML · CSS · JavaScript",
+        href: "https://websitesekolahai.pages.dev/",
+        shot: "/shots/websitesekolahai.webp",
         live: true,
       },
       {
@@ -319,11 +319,11 @@ const id: Dict = {
         live: true,
       },
       {
-        name: "WebsiteSekolahAI",
-        desc: "Halaman penawaran WebsiteSekolahAI: sistem sekolah lengkap — presensi, ujian CBT, dan rapor — untuk sekolah yang ingin digital tanpa ribet.",
-        stack: "HTML · CSS · JavaScript",
-        href: "https://websitesekolahai.pages.dev/",
-        shot: "/shots/websitesekolahai.webp",
+        name: "Uang Kematianku",
+        desc: "Pencatatan dana sosial (kas kematian) RT 05/01 KP Ciletuh agar aliran keuangannya transparan dan rapi.",
+        stack: "React · Vite",
+        href: "https://uang-kematianku.netlify.app/",
+        shot: "/shots/uang-kematianku.webp",
         live: true,
       },
       {
